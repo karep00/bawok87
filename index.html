@@ -1,1 +1,98 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BAWOKEXPRES87</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#111;color:#fff;font-family:system-ui,sans-serif}main{text-align:center}h1{letter-spacing:.08em}p{opacity:.7}</style></head><body><main><h1>BAWOKEXPRES87</h1><p>Segera hadir.</p></main></body></html>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BAWOKEK PRES.CV — Galeri Foto</title>
+<meta name="description" content="Galeri foto BAWOKEK PRES.CV — 43 foto, buat hiburan, for fun.">
+<meta name="theme-color" content="#f4ecd8">
+<meta property="og:title" content="BAWOKEK PRES.CV">
+<meta property="og:description" content="BAWOKEK PRES.CV">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://karep00.github.io/bawok87/">
+<meta property="og:image" content="https://karep00.github.io/bawok87/og-v2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo BAWOKEK PRES.CV">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BAWOKEK PRES.CV">
+<meta name="twitter:description" content="BAWOKEK PRES.CV">
+<meta name="twitter:image" content="https://karep00.github.io/bawok87/og-v2.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="site-checking">
+
+<section class="closedPage" id="closedPage" hidden>
+  <p class="closedKicker">★ For Fun ★</p>
+  <h2>Bawokek<span class="line2">Pres<span class="cv">.CV</span></span></h2>
+  <p class="closedTitle">Website sedang ditutup sementara</p>
+  <p class="closedSub">Galerinya lagi istirahat sebentar. Coba mampir lagi nanti ya.</p>
+  <span class="chip paid">★ Web Ini Berbayar</span>
+</section>
+
+<header>
+  <div class="toprow">
+    <span><span class="dot"></span>For Fun</span>
+    <span id="countTop">43 Foto</span>
+  </div>
+  <h1>Bawokek<span class="line2">Pres<span class="cv">.CV</span></span></h1>
+  <div class="sticker">Galeri<br>For<br>Fun ★</div>
+  <p class="sub">Satu dinding, <span id="countWords">empat puluh tiga</span> momen. Dinding foto buat hiburan — ketuk foto buat lihat lebih dekat, geser buat lanjut.</p>
+  <div class="meta" id="metaChips">
+    <span class="chip paid">★ Web Ini Berbayar</span>
+    <span class="chip y">★ Galeri</span>
+    <span class="chip" id="countChip">43 Momen</span>
+    <span class="chip r">Buat Hiburan</span>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="marqueeTrack"></div></div>
+
+<section class="controls">
+  <h2>Dinding Foto <em>— pilih favoritmu</em></h2>
+  <div class="btns">
+    <button class="btn" id="shuffleBtn" type="button">⇄ Acak Urutan</button>
+    <button class="btn alt" id="resetBtn" type="button">Urut Semula</button>
+  </div>
+</section>
+
+<main>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>
+  <b>BAWOKEK PRES.CV</b>
+  <span id="countFooter">For Fun ★ 43 foto</span>
+  <span>Ketuk · Geser · Senyum</span>
+</footer>
+
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Lihat foto besar">
+  <button class="close" id="lbClose" type="button" aria-label="Tutup">✕</button>
+  <button class="nav prev" id="lbPrev" type="button" aria-label="Foto sebelumnya">‹</button>
+  <figure>
+    <span class="lbwrap"><img id="lbImg" alt="" draggable="false"><span class="watermark">BAWOKEK PRES.CV</span></span>
+    <figcaption><b id="lbNum"></b> &nbsp;/&nbsp; <span id="lbTotal">43</span> &nbsp;·&nbsp; BAWOKEK PRES.CV<span class="lbCaption" id="lbCaption"></span></figcaption>
+  </figure>
+  <section class="panel" aria-label="Reaksi dan komentar foto ini">
+    <div class="reactions" id="reactions"></div>
+    <h3>Komentar <span id="ccountTitle"></span> <span class="live">● LIVE</span></h3>
+    <ul class="clist" id="clist"></ul>
+    <p class="cnote">Komentar tampil publik — nama &amp; isi komentarmu bisa dilihat semua pengunjung. Tulis yang sopan ya.</p>
+    <form class="cform" id="cform">
+      <input id="cname" type="text" maxlength="40" placeholder="Nama (boleh kosong)" autocomplete="name">
+      <textarea id="ctext" maxlength="500" placeholder="Tulis komentar buat foto ini…" required></textarea>
+      <input class="hp" id="cwebsite" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <span class="hint" id="ccount">0/500</span>
+      <button class="send" id="csend" type="submit">Kirim</button>
+    </form>
+    <p class="cmsg" id="cmsg" role="status"></p>
+  </section>
+  <button class="nav next" id="lbNext" type="button" aria-label="Foto berikutnya">›</button>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
