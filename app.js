@@ -54,7 +54,7 @@ let current = 0;                    // position within `order` shown in lightbox
 // State komentar/reaksi — WAJIB dideklarasikan sebelum render() pertama
 // dipanggil, kalau tidak kena TDZ ReferenceError dan script berhenti.
 const EMOJIS = ["❤️","😂","😮","😢","🔥","👍"];
-const API = "https://bawokekpres.netlify.app/api";
+const API = "https://bawok87-api.karepkuloh00.workers.dev/api";
 const reactionsEl = document.getElementById("reactions");
 const clistEl = document.getElementById("clist");
 const cmsgEl = document.getElementById("cmsg");
@@ -417,7 +417,7 @@ function refreshSummary(){
       const fresh = extra.filter(ph=>ph && Number.isInteger(ph.id) && !known.has(ph.id));
       if(fresh.length){
         const wasShuffled = order.some((v,i)=>v!==i);
-        PHOTOS = PHOTOS.concat(fresh.map(ph=>({id:ph.id, src:(typeof ph.src==="string" && ph.src.startsWith("/")) ? "https://bawokekpres.netlify.app"+ph.src : ph.src, caption:ph.caption||""})));
+        PHOTOS = PHOTOS.concat(fresh.map(ph=>({id:ph.id, src:(typeof ph.src==="string" && ph.src.startsWith("/")) ? "https://bawok87-api.karepkuloh00.workers.dev"+ph.src : ph.src, caption:ph.caption||""})));
         if(!wasShuffled) order = PHOTOS.map((_,i)=>i);
         else fresh.forEach((_,k)=>order.push(PHOTOS.length-fresh.length+k));
         updateCounts();

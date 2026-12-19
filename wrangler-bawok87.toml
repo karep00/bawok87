@@ -1,0 +1,7 @@
+name = "bawok87-api"
+main = "worker-api.js"
+compatibility_date = "2026-12-19"
+
+[[kv_namespaces]]
+binding = "GALERI_KV"
+id = "b466ed88a149425c9db3f30451cb71df"
